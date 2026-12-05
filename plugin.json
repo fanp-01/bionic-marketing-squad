@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bionic-marketing-squad",
+  "version": "1.0.0",
+  "description": "Marketing specialist workflows and shared business context.",
+  "author": {
+    "name": "Fanfare Partners"
+  },
+  "repository": "https://github.com/fanp-01/bionic-marketing-squad"
+}

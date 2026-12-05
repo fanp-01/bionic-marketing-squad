@@ -1,0 +1,16 @@
+{
+  "name": "bionic-marketing-squad",
+  "version": "1.0.0",
+  "description": "Marketing specialist workflows and business context.",
+  "author": { "name": "Fanfare Partners" },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Bionic Marketing Squad",
+    "shortDescription": "Specialist marketing workflows",
+    "longDescription": "A coordinated set of marketing specialist workflows grounded in shared business context.",
+    "developerName": "Fanfare Partners",
+    "category": "Marketing",
+    "capabilities": ["Analyze", "Generate"],
+    "defaultPrompt": "Assemble the right marketing specialists for this task."
+  }
+}
